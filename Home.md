@@ -12,3 +12,4 @@ Some useful links for development time:
 - Form design: https://www.smashingmagazine.com/2018/08/best-practices-for-mobile-form-design/
 - Create and monitor geofences: https://developer.android.com/training/location/geofencing
 - Request App Permisions: https://developer.android.com/training/permissions/requesting
+- Location samples: https://github.com/android/location-samples
