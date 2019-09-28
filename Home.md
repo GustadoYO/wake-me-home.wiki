@@ -10,3 +10,5 @@ Some useful links for development time:
 - Guide to app architecture: https://developer.android.com/jetpack/docs/guide#recommended-app-arch
 - Material design color palette: https://www.materialpalette.com/orange/teal
 - Form design: https://www.smashingmagazine.com/2018/08/best-practices-for-mobile-form-design/
+- Create and monitor geofences: https://developer.android.com/training/location/geofencing
+- Request App Permisions: https://developer.android.com/training/permissions/requesting
